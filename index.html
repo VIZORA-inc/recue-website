@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RECUE - DJ Mix Recorder</title>
+  <meta name="description" content="RECUEはUSBミキサーやオーディオインターフェースからDJ MIXを録音し、波形・タグ・カバー画像つきで管理できるiPhoneアプリです。">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="./styles.css?v=20260619z">
+  <script src="./main.js?v=20260619z" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="RECUE home">
+      <img src="./assets/app-icon.png" alt="">
+      <span>RECUE</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#screens">Screens</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#support">Support</a>
+    </nav>
+    <div class="language-switch" aria-label="Language selector">
+      <button type="button" data-lang-toggle="ja" aria-pressed="true">JP</button>
+      <button type="button" data-lang-toggle="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">DJ Mix Recorder for iPhone</p>
+        <h1 data-i18n="hero.title">USBミキサーからDJ MIXをそのまま録音。</h1>
+        <p class="lead" data-i18n="hero.lead">
+          RECUEはUSBミキサーやオーディオインターフェースからの録音に特化したiPhoneアプリです。DJミキサーからUSB一本で接続して、高音質なDJ MIXをそのまま録音できます。
+        </p>
+        <div class="actions">
+          <a class="app-store-badge" href="#download" aria-label="App Storeで入手">
+            <img src="./assets/app-store-badge-jp.svg" alt="App Storeで入手">
+          </a>
+          <a class="button button--primary button--screen-link" href="#screens" data-i18n="hero.screenButton">画面を見る</a>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="RECUE app screens">
+        <div class="signal-card signal-card--top">
+          <span>48kHz</span>
+          <b>WAV / CAF</b>
+        </div>
+        <figure class="phone-shot phone-shot--hero-main">
+          <img src="./assets/record.png" alt="RECUEの録音画面">
+        </figure>
+        <figure class="phone-shot phone-shot--hero-side">
+          <img src="./assets/library.png" alt="RECUEのライブラリ画面">
+        </figure>
+        <div class="signal-card signal-card--bottom">
+          <span>Peak</span>
+          <b>0%</b>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="intro intro--story">
+      <div class="intro__copy">
+        <p class="eyebrow section-chip" data-i18n="story.eyebrow">Developer Note</p>
+        <h2 data-i18n="story.title">DJ MIXを、いちばん良い音で残したかった。</h2>
+        <p data-i18n="story.body1">
+          DJをしている中で、PCを持ち込んだり、レコーダーを買ったり、録音アプリを試したりしてきました。それでも思うようなクオリティでDJ MIXを残せず、RECUEの開発に至りました。
+        </p>
+      </div>
+      <div class="story-panel" aria-label="USBミキサーからRECUEに録音する流れ">
+        <div class="story-panel__row">
+          <span>USB Mixer</span>
+          <i></i>
+          <span>RECUE</span>
+        </div>
+        <div class="story-wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p>Digital in. No extra recorder. No laptop capture setup.</p>
+      </div>
+      <div class="intro__copy intro__copy--after-panel">
+        <p data-i18n="story.body2">
+          デジタルミキサーの音は、デジタルのまま録音するのが最も自然なはずです。RECUEはUSBミキサーやオーディオインターフェースからの録音に特化した、DJのための録音アプリです。まずはトライアル期間で、お持ちのミキサーとの相性と使い勝手を確かめてください。
+        </p>
+      </div>
+    </section>
+
+    <section class="screen-feature">
+      <div class="screen-feature__copy">
+        <span class="number">01</span>
+        <p class="eyebrow">Record</p>
+        <h3 data-i18n="record.title">録音前に、必要な情報を一画面で。</h3>
+        <p data-i18n="record.body">
+          入力ソース、録音フォーマット、空き容量、録音可能時間、録音レベルをまとめて確認。USBではない入力や録音リスクにも気づきやすく、迷わず録音を始められます。
+        </p>
+        <ul class="point-list">
+          <li data-i18n="record.point1">CAF 32bit float / WAV 24bitの形式切り替え</li>
+          <li data-i18n="record.point2">空き容量と録音可能時間の表示</li>
+          <li data-i18n="record.point3">ピーク率と録音レベルの確認</li>
+        </ul>
+      </div>
+      <figure class="phone-shot feature-shot">
+        <img src="./assets/record.png" alt="RECUEの録音画面">
+      </figure>
+    </section>
+
+    <section class="screen-feature screen-feature--reverse">
+      <div class="screen-feature__copy">
+        <span class="number">02</span>
+        <p class="eyebrow">Library</p>
+        <h3 data-i18n="library.title">録ったMIXの管理をより直感的に。</h3>
+        <p data-i18n="library.body">
+          ライブラリでは録音時間、日付、容量、波形、フォーマットを一覧で確認。カバー画像つきのMIXも同じ流れで管理できます。共有ボタンからAirDropなどですぐに書き出せます。
+        </p>
+        <ul class="point-list">
+          <li data-i18n="library.point1">録音数と合計時間をすぐ確認</li>
+          <li data-i18n="library.point2">48kHzなどの形式タグを表示</li>
+          <li data-i18n="library.point3">共有ボタンから素早く書き出し</li>
+        </ul>
+      </div>
+      <figure class="phone-shot feature-shot">
+        <img src="./assets/library.png" alt="RECUEのライブラリ画面">
+      </figure>
+    </section>
+
+    <section class="screen-feature">
+      <div class="screen-feature__copy">
+        <span class="number">03</span>
+        <p class="eyebrow">Details</p>
+        <h3 data-i18n="details.title">タイトル、タグ、カバー画像まで自分好みに整える。</h3>
+        <p data-i18n="details.body">
+          詳細画面では波形プレビューを見ながら録音を確認し、タイトル、タグ、メモ、カバー画像を編集。あとから探しやすいライブラリにできます。
+        </p>
+        <ul class="point-list">
+          <li data-i18n="details.point1">波形プレビューと再生</li>
+          <li data-i18n="details.point2">タグ、メモ、カバー画像の編集</li>
+          <li data-i18n="details.point3">品質サマリーへアクセス</li>
+        </ul>
+      </div>
+      <figure class="phone-shot feature-shot">
+        <img src="./assets/details.png" alt="RECUEの詳細画面">
+      </figure>
+    </section>
+
+    <section class="screen-feature screen-feature--reverse">
+      <div class="screen-feature__copy">
+        <span class="number">04</span>
+        <p class="eyebrow">Player</p>
+        <h3 data-i18n="player.title">聴き返すときは、音楽プレイヤーのように。</h3>
+        <p data-i18n="player.body">
+          再生中のバーからフルスクリーンプレイヤーへ。音楽プレイヤーのような感覚で、自分のMIXを聴き返せます。
+        </p>
+        <ul class="point-list">
+          <li data-i18n="player.point1">フルスクリーン再生</li>
+          <li data-i18n="player.point2">見やすいプレイヤー</li>
+          <li data-i18n="player.point3">MIXの振り返りに</li>
+        </ul>
+      </div>
+      <figure class="phone-shot feature-shot">
+        <img src="./assets/player.png" alt="RECUEのフルスクリーンプレイヤー画面">
+      </figure>
+    </section>
+
+    <section id="features" class="feature-board">
+      <div class="feature-board__header">
+        <p class="eyebrow">Features</p>
+        <h2 data-i18n="features.title">DJ MIXの録音に必要なことだけを、このアプリで。</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <span>Input</span>
+          <h3 data-i18n="features.inputTitle">USB入力を前提に確認</h3>
+          <p data-i18n="features.inputBody">ミキサーやオーディオインターフェースを接続し、録音前に入力状態をチェックできます。</p>
+        </article>
+        <article>
+          <span>Waveform</span>
+          <h3 data-i18n="features.waveformTitle">整理しやすい保存先</h3>
+          <p data-i18n="features.waveformBody">タイトル、タグ、メモ、カバー画像をまとめ、あとから見つけやすい状態で残せます。</p>
+        </article>
+        <article>
+          <span>Export</span>
+          <h3 data-i18n="features.exportTitle">共有と書き出し</h3>
+          <p data-i18n="features.exportBody">録音ファイルをすぐ共有。必要な範囲だけを書き出すトリム編集にもつながります。</p>
+        </article>
+        <article>
+          <span>Player</span>
+          <h3 data-i18n="features.playerTitle">振り返りも簡単に</h3>
+          <p data-i18n="features.playerBody">音楽プレイヤーのような操作感で、録音したMIXをすぐに聴き返せます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="download" class="download">
+      <div>
+        <p class="eyebrow">Try RECUE</p>
+        <h2 data-i18n="download.title">まずは7日間、お使いのDJ環境で。</h2>
+        <p data-i18n="download.body">実際のDJミキサーで録音を試し、問題なく使えたら買い切りでアンロックできます。サブスクリプションではありません。</p>
+      </div>
+      <a class="app-store-badge" href="#" aria-label="App Storeで入手">
+        <img src="./assets/app-store-badge-jp.svg" alt="App Storeで入手">
+      </a>
+    </section>
+
+    <section id="support" class="support-hero">
+      <p class="eyebrow">Support</p>
+      <h2>RECUE Support</h2>
+      <p class="lead" data-i18n="support.lead">
+        RECUEの使い方、USBミキサーやオーディオインターフェースとの接続、録音や購入に関するお問い合わせ、アプリに関するフィードバックやご要望はこちらにお問い合わせ下さい。
+      </p>
+      <div class="actions">
+        <a class="button button--primary" href="mailto:support@vizora.jp?subject=RECUE%20Support" data-i18n="support.mailButton">メールで問い合わせる</a>
+        <a class="button button--secondary" href="#faq" data-i18n="support.faqButton">FAQを見る</a>
+      </div>
+    </section>
+
+    <section class="support-grid">
+      <article class="support-card">
+        <span>Before Contact</span>
+        <h2 data-i18n="support.beforeTitle">お問い合わせ前にご確認ください</h2>
+        <ul class="support-list">
+          <li data-i18n="support.before1">ミキサーやオーディオインターフェースがUSBでiPhoneに接続されているか</li>
+          <li data-i18n="support.before2">iPhoneのマイク入力許可がRECUEに与えられているか</li>
+          <li data-i18n="support.before3">録音前に入力名とメーターが反応しているか</li>
+          <li data-i18n="support.before4">空き容量が十分にあるか</li>
+          <li data-i18n="support.before5">長時間録音の場合、iPhoneを充電できる状態か</li>
+        </ul>
+      </article>
+
+      <article class="support-card">
+        <span>Contact</span>
+        <h2 data-i18n="support.contactTitle">不具合報告に含めてほしい情報</h2>
+        <ul class="support-list">
+          <li data-i18n="support.contact1">使用しているiPhoneの機種</li>
+          <li data-i18n="support.contact2">iOSバージョン</li>
+          <li data-i18n="support.contact3">接続しているミキサーまたはオーディオインターフェース名</li>
+          <li data-i18n="support.contact4">録音フォーマット（WAV / CAF）</li>
+          <li data-i18n="support.contact5">発生した操作手順とスクリーンショット</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="faq" class="support-section">
+      <p class="eyebrow">FAQ</p>
+      <div class="faq-list">
+        <article>
+          <h2 data-i18n="faq.mixerTitle">対応しているミキサーは？</h2>
+          <p data-i18n="faq.mixerBody">RECUEはUSBオーディオ入力としてiPhoneに認識されるDJミキサーやオーディオインターフェースでの利用を想定しています。機器ごとの動作は無料トライアルでご確認ください。</p>
+        </article>
+        <article>
+          <h2 data-i18n="faq.formatTitle">録音できる形式は？</h2>
+          <p data-i18n="faq.formatBody">WAV（24-bit PCM）とCAF（32-bit Float）に対応しています。利用できるサンプルレートや入力チャンネルは、接続機器およびiOSの仕様によって異なる場合があります。</p>
+        </article>
+        <article>
+          <h2 data-i18n="faq.usbTitle">USB入力ではない場合は録音できますか？</h2>
+          <p data-i18n="faq.usbBody">録音自体は可能な場合がありますが、内蔵マイクなど別の入力で録音される可能性があります。DJミキサーからの録音では、USB接続後に入力名とメーターをご確認ください。</p>
+        </article>
+        <article>
+          <h2 data-i18n="faq.purchaseTitle">購入後も使えない場合は？</h2>
+          <p data-i18n="faq.purchaseBody">アプリを再起動し、アンロック画面の「購入を復元」をお試しください。それでも解決しない場合は、購入日時と状況を添えてお問い合わせください。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <strong>RECUE</strong>
+      <span>VIZORA, INC.</span>
+    </div>
+    <span><a href="#support">Support</a> / DJ Mix Recorder for iPhone</span>
+  </footer>
+</body>
+</html>
